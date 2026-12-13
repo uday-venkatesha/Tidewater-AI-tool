@@ -1,0 +1,20 @@
+# Who reviews what. GitHub reads this file to request reviews automatically.
+# Replace uday-venkatesha with your username (keep the @).
+# With one GitHub account every line points to you; the comment on each line
+# names the "teammate" whose hat you wear when you review changes there.
+
+*                    @uday-venkatesha   # default: Tech Lead (Ravi)
+
+/app/api/            @uday-venkatesha   # BE
+/app/db/             @uday-venkatesha   # BE
+/app/workflow/       @uday-venkatesha   # BE
+/app/schemas/        @uday-venkatesha   # BE + ML: shared contract, every role reviews
+/app/extraction/     @uday-venkatesha   # ML
+/evals/              @uday-venkatesha   # ML
+/app/validation/     @uday-venkatesha   # DE
+/app/reporting/      @uday-venkatesha   # DE
+/data/               @uday-venkatesha   # DE
+/ui/                 @uday-venkatesha   # FE
+/infra/              @uday-venkatesha   # OPS
+/tests/e2e/          @uday-venkatesha   # OPS
+/.github/            @uday-venkatesha   # OPS
