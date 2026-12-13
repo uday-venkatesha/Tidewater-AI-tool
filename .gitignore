@@ -1,0 +1,33 @@
+# Secrets: never commit these (SEC-1)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Data: synthetic output and uploaded files stay out of git (PRIV-5)
+data/synthetic/output/
+storage/
+uploads/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+build/
+dist/
+
+# Tooling caches and reports
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
